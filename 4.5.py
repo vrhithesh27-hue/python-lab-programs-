@@ -1,0 +1,11 @@
+t=(1,2,2,3,4)
+print("tuple :",t)
+lst=list(t)
+print(" tuple-> list (modified):",lst)
+print(" list-> tuple:", tuple(lst))
+print("tuple-> set:",str(t))
+pairs=(("id",101),("name","kanchi"),("dept","cse"))
+print("tuple->dict:",dict(pairs))
+s="python"
+print("string ->tuple",tuple(s))
+print("tuple->string","".join(('p','y','t')))
